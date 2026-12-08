@@ -9,11 +9,11 @@
         "guzzlehttp/guzzle": "^7.2",
         "intervention/image": "^3.11",
         "laravel/framework": "^10.10",
-        "laravel/passport": "^12.4",
+        "laravel/passport": "^11.8",
         "laravel/sanctum": "^3.3",
         "laravel/tinker": "^2.8",
         "maatwebsite/excel": "^3.1",
-        "milon/barcode": "^13.1"
+        "milon/barcode": "^10.0"
     },
     "require-dev": {
         "fakerphp/faker": "^1.9.1",
